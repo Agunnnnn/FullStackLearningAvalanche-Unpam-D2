@@ -1,13 +1,27 @@
-# Sample Hardhat Project
+# Avalanche Short Course
+# TUGAS YANG SAYA KERJAKAN
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+##3.1 Task 1 – Ownership
+Pastikan contract memiliki:
+-owner
+-Event OwnerSet
 
-Try running some of the following tasks:
+##3.2 Task 2 – Event Validation
+Pastikan:
+-OwnerSet muncul saat deploy
+-ValueUpdated muncul saat set value
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.ts
-```
+##3.3 Task 3 – Deploy Ulang
+Compile ulang
+Deploy ulang ke Fuji
+Simpan:
+-Contract address
+-ABI JSON
+
+##Task 4 – (Optional / Advanced) Access Control
+menggunakan
+
+modifier onlyOwner() {
+    require(msg.sender == owner, "Not owner");
+    _;
+}
